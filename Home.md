@@ -1,1 +1,2 @@
-Welcome to the terms wiki!
+
+https://github.com/plsummers/terms/blob/main/PrivacyPolicy
