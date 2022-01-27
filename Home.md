@@ -5,7 +5,7 @@ Website Terms and Conditions of Use
 
 
 
-By accessing this Website, accessible from http://card-world.metalabs.gg/, you are agreeing to be bound by these Website Terms and Conditions of Use and agree that you are responsible for the agreement with any applicable local laws. If you disagree with any of these terms, you are prohibited from accessing this site. The materials contained in this Website are protected by copyright and trade mark law.
+By accessing this Website, accessible from ( http://card-world.metalabs.gg/,  https://card-world.hyper.co/,  https://card-world.io,  https://card-world.info, or any other associated domain or social media page) , you are agreeing to be bound by these Website Terms and Conditions of Use and agree that you are responsible for the agreement with any applicable local laws. If you disagree with any of these terms, you are prohibited from accessing this site. The materials contained in this Website are protected by copyright and trade mark law.
 
 
 
@@ -53,7 +53,7 @@ Card World LLC may revise these Terms of Use for its Website at any time without
 
 Please read our Privacy Policy.
 
-
+https://github.com/plsummers/terms/blob/main/PrivacyPolicy
 
 
 9. Governing Law
